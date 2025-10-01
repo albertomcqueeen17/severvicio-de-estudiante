@@ -1,0 +1,18 @@
+
+# Server
+NODE_ENV=development
+PORT=3000
+HTTPS_PORT=3443
+
+# Database
+MONGODB_URI=mongodb://localhost:27017/estudiantes_db
+# Para MongoDB Atlas:
+# MONGODB_URI=mongodb+srv://usuario:password@cluster.mongodb.net/estudiantes_db
+
+# JWT
+JWT_SECRET=tu_clave_secreta_super_segura_aqui
+JWT_EXPIRE=30d
+
+# SSL (opcional para desarrollo)
+SSL_KEY_PATH=./certs/private-key.pem
+SSL_CERT_PATH=./certs/certificate.pem
